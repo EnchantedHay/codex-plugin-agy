@@ -1,0 +1,8 @@
+{
+  "codex-review-gate": {
+    "enabled": true,
+    "Stop": [
+      { "type": "command", "command": "node ./scripts/stop.mjs", "timeout": 330 }
+    ]
+  }
+}

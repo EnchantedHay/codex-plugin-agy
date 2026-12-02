@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codex-plugin-agy",
+  "displayName": "codex-plugin-agy",
+  "version": "1.1.0",
+  "description": "在 Antigravity 中调用本机 Codex，审查 Git 改动、委派任务、跟踪后台结果，或将当前工作交给 Codex 继续。",
+  "suggestedPrompts": ["用 Codex 审查当前改动", "让 Codex 检查这次设计的边界条件", "把当前会话交接给 Codex"]
+}
